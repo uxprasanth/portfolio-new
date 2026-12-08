@@ -1,0 +1,10 @@
+{
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/loyaltri.html", "destination": "/#case-loyaltri", "permanent": false },
+    { "source": "/motuse.html", "destination": "/#case-motusone", "permanent": false },
+    { "source": "/seed.html", "destination": "/#case-seed", "permanent": false },
+    { "source": "/extravelmoney.html", "destination": "/#case-extravelmoney", "permanent": false },
+    { "source": "/veeble.html", "destination": "/#case-veeble", "permanent": false }
+  ]
+}
